@@ -2140,3 +2140,4 @@
 2025-03-09 21:25:02 update gitignore
 2025-12-13 18:31:50 fix warnings
 2025-05-14 17:51:14 improve caching
+2025-01-24 02:55:58 fix null pointer
