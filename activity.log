@@ -6337,3 +6337,4 @@
 2025-08-28 04:14:26 remove legacy code
 2025-01-31 17:34:43 adjust validation rules
 2025-11-30 01:59:13 update configs for prod
+2025-02-08 02:30:35 add helper function
