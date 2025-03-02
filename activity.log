@@ -4014,3 +4014,4 @@
 2025-07-14 00:36:32 fix typo in docs
 2025-04-28 03:49:05 update schema migration
 2025-03-21 15:08:51 better error handling
+2025-03-02 15:42:47 fix crash issue
