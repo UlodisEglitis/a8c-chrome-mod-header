@@ -5752,3 +5752,4 @@
 2025-08-08 20:30:29 update database schema
 2025-04-23 14:13:46 tweak configs
 2025-10-20 06:29:57 fix typo in docs
+2025-03-10 22:47:09 better error handling
