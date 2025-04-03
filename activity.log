@@ -521,3 +521,4 @@
 2025-11-05 09:11:11 patch memory leak
 2025-03-29 09:44:53 update version
 2025-04-20 08:54:34 stabilize build
+2025-04-03 08:52:09 fix null pointer
