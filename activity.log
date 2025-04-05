@@ -1472,3 +1472,4 @@
 2025-02-11 11:49:20 update scripts
 2025-08-25 12:42:16 rollback changes
 2025-10-31 14:36:44 improve maintainability
+2025-04-05 03:19:53 better error handling
