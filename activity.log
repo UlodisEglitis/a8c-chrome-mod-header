@@ -8232,3 +8232,4 @@
 2025-04-11 02:09:35 fix bug
 2025-10-14 04:10:27 update LICENSE
 2025-04-13 03:22:09 fix encoding issue
+2025-06-03 19:21:12 fix null pointer
