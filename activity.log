@@ -8494,3 +8494,4 @@
 2025-11-13 22:23:44 add example file
 2025-04-25 10:59:22 update gitignore
 2025-03-04 13:00:33 update configs for prod
+2025-06-07 14:41:06 better error handling
