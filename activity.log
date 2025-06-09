@@ -682,3 +682,4 @@
 2025-09-27 14:46:41 update docs with examples
 2025-10-24 15:25:34 fix crash issue
 2025-06-23 00:03:26 update database schema
+2025-06-09 13:31:32 improve logging format
