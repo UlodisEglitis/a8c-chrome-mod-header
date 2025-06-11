@@ -8618,3 +8618,4 @@
 2025-03-09 22:53:58 clean project structure
 2025-07-23 11:39:06 update database schema
 2025-05-18 17:07:51 fix docker build
+2025-06-11 13:29:25 add tests
