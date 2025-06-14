@@ -1093,3 +1093,4 @@
 2025-11-19 20:30:02 patch memory leak
 2025-11-07 00:14:23 fix crash issue
 2025-10-28 19:46:36 update database schema
+2025-06-15 00:09:55 fix config bug
