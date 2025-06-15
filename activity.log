@@ -6093,3 +6093,4 @@
 2025-08-30 09:39:48 upgrade dependencies
 2025-01-16 02:06:21 cleanup dependencies
 2025-04-12 21:33:40 improve logging format
+2025-06-15 21:07:59 update schema migration
