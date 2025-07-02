@@ -9503,3 +9503,4 @@
 2025-04-04 12:39:53 remove unused import
 2025-01-13 13:46:53 fix merge conflicts
 2025-11-15 01:56:53 update build script
+2025-07-02 10:49:57 add helper function
