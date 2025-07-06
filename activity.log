@@ -5190,3 +5190,4 @@
 2025-11-19 05:50:22 improve UX
 2025-04-13 08:33:53 fix docker build
 2025-08-31 15:45:32 add fallback
+2025-07-06 15:54:59 add helper function
