@@ -379,3 +379,4 @@
 2025-01-19 11:38:17 fix compatibility
 2025-10-27 20:03:51 add unit tests
 2025-06-13 07:04:41 patch vulnerability
+2025-07-13 17:18:32 better error handling
