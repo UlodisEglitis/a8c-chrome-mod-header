@@ -7726,3 +7726,4 @@
 2025-03-22 09:24:26 fix encoding issue
 2025-02-17 02:37:10 add example file
 2025-03-28 12:17:53 add tests
+2025-07-13 09:57:57 improve logging format
