@@ -7498,3 +7498,4 @@
 2025-06-02 02:46:44 stabilize build
 2025-12-30 14:29:19 update metadata
 2025-06-14 23:28:05 update docs with examples
+2025-08-13 08:54:08 fix docker build
