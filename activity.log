@@ -5560,3 +5560,4 @@
 2025-01-29 10:07:26 upgrade dependencies
 2025-07-05 07:06:04 minor refactor
 2025-06-29 22:49:46 add tests
+2025-08-14 20:58:25 fix crash issue
