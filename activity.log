@@ -2466,3 +2466,4 @@
 2025-11-08 13:35:23 fix encoding issue
 2025-10-21 03:18:48 add integration tests
 2025-03-10 11:39:38 add unit tests
+2025-08-23 06:49:32 reduce complexity
