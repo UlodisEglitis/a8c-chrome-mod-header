@@ -583,3 +583,4 @@
 2025-03-13 02:17:11 add comments
 2025-03-28 20:04:50 clean project structure
 2025-08-28 12:38:24 fix edge case
+2025-08-30 19:29:12 better error handling
