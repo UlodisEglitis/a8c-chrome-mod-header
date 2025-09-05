@@ -6439,3 +6439,4 @@
 2025-12-13 18:20:56 fix misconfiguration
 2025-05-17 03:45:49 update docs with examples
 2025-07-02 02:02:31 patch memory leak
+2025-09-05 10:49:13 update configs for prod
