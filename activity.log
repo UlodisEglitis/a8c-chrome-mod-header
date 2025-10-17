@@ -5665,3 +5665,4 @@
 2025-09-21 10:43:52 fix build error
 2025-08-24 11:44:22 update headers
 2025-05-20 18:27:37 update constants
+2025-10-17 14:45:17 fix null pointer
