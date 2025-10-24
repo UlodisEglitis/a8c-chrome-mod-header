@@ -6741,3 +6741,4 @@
 2025-08-17 12:41:48 fix timezone issue
 2025-01-24 19:07:04 update schema migration
 2025-08-17 20:21:53 small refactor
+2025-10-24 12:50:25 adjust error messages
