@@ -3991,3 +3991,4 @@
 2025-01-16 17:42:34 fix config bug
 2025-08-31 03:43:29 fix typo in docs
 2025-07-24 22:55:33 improve logging format
+2025-10-27 07:20:00 better error handling
