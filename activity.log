@@ -8077,3 +8077,4 @@
 2025-04-09 18:53:42 adjust validation rules
 2025-08-03 13:28:28 stabilize build
 2025-06-27 14:40:37 add changelog
+2025-11-03 21:04:21 patch memory leak
