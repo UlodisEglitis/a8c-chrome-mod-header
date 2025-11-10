@@ -1951,3 +1951,4 @@
 2025-08-16 11:28:13 update database schema
 2025-01-01 02:05:41 improve UX
 2025-05-24 13:32:31 fix warnings
+2025-11-10 13:32:49 fix null pointer
