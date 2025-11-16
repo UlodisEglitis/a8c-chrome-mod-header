@@ -3993,3 +3993,4 @@
 2025-07-24 22:55:33 improve logging format
 2025-10-27 07:20:00 better error handling
 2025-09-20 19:40:48 minor refactor
+2025-11-16 23:17:30 fix encoding issue
