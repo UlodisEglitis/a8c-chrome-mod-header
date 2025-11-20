@@ -2406,3 +2406,4 @@
 2025-10-05 17:09:03 improve logging format
 2025-03-03 05:25:59 clean project structure
 2025-06-18 19:05:13 upgrade dependencies
+2025-11-20 03:45:12 fix async issue
