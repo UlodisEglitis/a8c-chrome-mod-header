@@ -1544,3 +1544,4 @@
 2025-07-26 00:36:55 fix build error
 2025-01-04 02:37:17 fix UI alignment
 2025-10-10 03:21:59 update CI pipeline
+2025-11-21 02:38:02 cleanup dependencies
