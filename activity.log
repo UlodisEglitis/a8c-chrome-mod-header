@@ -684,3 +684,4 @@
 2025-06-23 00:03:26 update database schema
 2025-06-09 13:31:32 improve logging format
 2025-10-17 20:59:47 stabilize build
+2025-12-15 21:23:40 add fallback
